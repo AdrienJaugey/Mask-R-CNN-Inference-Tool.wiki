@@ -1,7 +1,5 @@
 Welcome to the Custom-Mask-R-CNN-for-kidney-s-cell-recognition wiki!
 
-* [Home](Home)
-
 **Getting started**
 * [Using the Inference Notebook](Using-the-Inference-Notebook)
   * [Specific steps for Google Colaboratory](Using-the-Inference-Notebook-with-Google-Colaboratory)
