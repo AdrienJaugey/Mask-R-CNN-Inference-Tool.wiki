@@ -8,7 +8,7 @@ An inference notebook is available in the root directory of the repository. You 
    * [Working with Google Colaboratory](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#working-with-google-colaboratory)
    * [Working Locally](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#working-locally)
    * [Common configuration](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#common-configuration)
-   *  *["Initialisation" cell](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#initialisation-cell)
+      * ["Initialisation" cell](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#initialisation-cell)
 
 # 1. Requirements
 At that time, you will at least need the following resources to run the inference notebook : 
