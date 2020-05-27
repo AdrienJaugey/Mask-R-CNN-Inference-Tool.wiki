@@ -1,6 +1,16 @@
 An inference notebook is available in the root directory of the repository. You can run it locally or through Google Colaboratory without any major modifications of the script.
 
-# Requirements
+# Index
+1. [Requirements](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#1-requirements)
+   * [Google Colaboratory specific requirements](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#google-colaboratory-specific-requirements)
+   * [Local usage requirements](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#local-usage-requirements)
+2. [Configuration of the notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#2-configuration-of-the-notebook)
+   * [Working with Google Colaboratory](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#working-with-google-colaboratory)
+   * [Working Locally](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#working-locally)
+   * [Common configuration](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#common-configuration)
+   *  *["Initialisation" cell](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook#initialisation-cell)
+
+# 1. Requirements
 At that time, you will at least need the following resources to run the inference notebook : 
 * A weights file (`.h5`);
 * An image to start an inference.
@@ -12,7 +22,7 @@ You will find specific requirements for Google Colaboratory in the [Using the In
 ## Local usage requirements
 You will find the specific requirements for local usage in the [Using the Inference Notebook Locally](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#specific-requirements) page.
 
-# Configuration of the notebook
+# 2. Configuration of the notebook
 ## Working with Google Colaboratory
 You will find the specific configuration explanation for Google Colaboratory in the [Using the Inference Notebook with Google Colaboratory](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#configuration-of-the-notebook) page.
 
