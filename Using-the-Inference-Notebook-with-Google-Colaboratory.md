@@ -1,6 +1,15 @@
 Using the Notebook Inference on Google Colaboratory will ask you a bit more of configuration. Common requirements and configuration are provided in the [Using the Inference Notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook) page. 
 
-# Specific requirements
+# Index
+1. [Specific requirements](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#specific-requirements)
+   * [Getting the files easily without upload](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#getting-the-files-easily-without-upload)
+2. [Configuration of the notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#configuration-of-the-notebook)
+   * ["Connecting to Google Drive" cell](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#connecting-to-google-drive-cell)
+   * ["Retrieving your image(s)" cell](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#retrieving-your-images-cell)
+   * ["By copy from Google Drive" and "Retrieving Weights File" cells](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#by-copy-from-google-drive-and-retrieving-weights-file-cells)
+
+
+# 1. Specific requirements
 To run the notebook on Google Colaboratory, you will need a google account and uploading the required files somewhere in your Google Drive folder.
 
 ## Getting the files easily without upload
