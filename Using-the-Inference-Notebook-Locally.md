@@ -1,4 +1,8 @@
-# Specific requirements
+# Index
+1. [Specific requirements](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#specific-requirements)
+2. [Configuration of the notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#configuration-of-the-notebook)
+
+# 1. Specific requirements
 You will need a compatible python environment to use the notebook. Having a GPU that can run AI easily is strongly recommended.
 
 The development and training environment was the following :
@@ -30,5 +34,5 @@ The development and training environment was the following :
 
 Installation Guide will come later.
 
-# Configuration of the notebook
+# 2. Configuration of the notebook
 There is no real specific configuration for the local usage of the notebook. However, you should create an _images_ directory in the directory where the notebook is located and keep the same structure as this repository (_mrcnn_ and _datasetTools_ directories with their respective files, _nephrology.py_ at the same place than the notebooks...). Then put the image(s) you want to start the inference on into the _images_ directory.
