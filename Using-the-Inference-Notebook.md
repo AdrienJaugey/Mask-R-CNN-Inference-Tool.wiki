@@ -6,45 +6,31 @@ At that time, you will at least need the following resources to run the inferenc
 * An image to start an inference.
 To get performance metrics for an image, you will also need an annotations file (see [Supported formats](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Annotations-format-compatibility#supported-formats)) having the same name as the image
 
-# Google Colaboratory additional requirements
-To run the notebook on Google Colaboratory, you will need a google account and uploading the required files somewhere in your Google Drive folder.
-
-## Getting the files easily without upload
-You can get the files directly in your Google Drive folder without having to upload it, you will need to know someone that can add you (with a Google Account, not an access link) to a Google Drive folder containing the wanted files and give you edit permissions. 
-
-1. Once you have access to the folder, make a copy of the wanted file (for example, the weights file as it is quite heavy). _Be sure that the person has **paused** its syncing client if it has **Backup and Sync from Google** installed on a running computer_.
-
-2. Right-click on the copy and move it to your personal Google Drive folder. _Once it is done, the other person can reactivate the syncing client if needed._
-
-3. You can rename the file that is in your Google Drive and use it with the notebook from now on.
-
-4. Repeat steps 1 to 3 for each file or folder you have to get.
+## Google Colaboratory specific requirements
+You will find specific requirements for Google Colaboratory in the [Using the Inference Notebook with Google Colaboratory](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#specific-requirements) page.
 
 ## Local usage requirements
-You will need a compatible python environment to use the notebook. Having a GPU that can run AI easily is strongly recommended.
-
-The development and training environment was the following :
-* Python 3.5
-* CUDA 9.0 (required?)
-* cuDNN 7.0 (required?)
-* tensorflow==1.7.0
-* tensorflow-gpu==1.7.0
-* keras==2.1.6
-* scipy==1.1.0 (required?)
-* jupyter
-
-Installation Guide will come later.
+You will find the specific requirements for local usage in the [Using the Inference Notebook Locally](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#specific-requirements) page.
 
 # Configuration of the notebook
-## Google Colaboratory
-A few variables have to be set in order to be able to run the notebook on Google Colaboratory. These are essentially paths to the needed files in Google Drive.
+## Working with Google Colaboratory
+You will find the specific configuration explanation for Google Colaboratory in the [Using the Inference Notebook with Google Colaboratory](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#configuration-of-the-notebook) page.
 
-### Connecting to Google Drive cell
-You can do this during the first execution, after completing all other configurations.  
-The first time this cell runs, a link will be prompted to allow Google Colaboratory to access your Google Drive folders. Follow the link, choose the account containing the required files (at least the weights file) and accept. Then copy the given link to the input text field under the first link you followed.
 
-### Retrieving your image(s) cell
-In this cell, you just have to choose the way you want to import your image(s) (and annotations files). Use the dropdown list on the right to choose if you want to upload directly the file(s) or if you want to import it/them from a Google Drive folder.
+## Working Locally
+You will find the specific configuration explanation for local usage in the [Using the Inference Notebook Locally](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#configuration-of-the-notebook) page.
 
-### By copy from Google Drive cell
-If you chose to get the file(s) from Google Drive, you may have to customize variables of this cell.
+
+## Common configuration
+### 'Initialisation' cell
+In this cell, you will find variables that will customize the model behavior, by defaults they are set to values than provided good results so you can experiment with changing them but you may get worse results. Google Colaboratory users will easier configuration process as you can use input text fields, sliders and checkboxes instead of writing everything in Jupyter.  
+* Inference variables : 
+  * ```MODEL_PATH```: this variable should be the same as the previous ```weightFileName``` variable if you are using Google Colaboratory, representing the name of the weights file. If you are using the notebook locally, this variable is the path to the weights file which can be in another directory than the notebook itself. If you have imported more than one weights file, you can switch the file that is used here, this has to be done between executions of course;
+  * ```RESULTS_PATH```: this variable represents the path to the results directories. The last directory in this path will be created each execution, in order not to overwrite previous results, a timestamp will be added to the name of the folder. For example, the default ```results/inference/``` path will give the ```results/inference_20200527_143042``` directory if the inference started on the 27th of May 2020 at 2:30:42 pm.
+  * ```DIVISION_SIZE```: this variable represents the side length of the square divisions that are used to divide the image. The model uses divisions to keep as many details on the images as it can.
+  * ```saveResults```: this variable determines whether the model should save the results or not. It may be useful if you only want the predicted annotations and/or the average precision of the model for an image, without getting the predicted image and confusion matrix.
+* Post-processing variables:
+  * ```FUSION_BB_THRESHOLD```: this threshold controls the first selection step of the results fusion process. It represents the least part of one of two bounding boxes being included in the other one to pass the step. 
+  * ```FUSION_MASK_THRESHOLD```: this threshold controls the last selection step of the results fusion process. It represents the least part of one of two masks being included in the other one for them to be fused.
+  * ```FILTER_BB_THRESHOLD```: this threshold controls the second selection step of the results filtering process, the first step being that the classes of the predicted elements has a different priority level. It represents the least part of one of two bounding boxes being included in the other one to pass the step.
+  * ```FILTER_MASK_THRESHOLD```: this threshold controls the last selection step of the results filtering process. It represents the least part of one of two masks being included in the other one for them to be filtered.
