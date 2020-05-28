@@ -25,29 +25,30 @@ Here is the custom adapter template :
 ```python
 class CustomAdapter(JSONAdapter):
     '''
-    In this example, this adapter would create and read JSON files. You can also inherits
-    from XMLAdapter if using XML files. If you are using an unique annotations format, 
-    that is not used for anything else (not a basic extension for example), you should 
-    inherits directly from AnnotationAdapter and also overwrite __str__(self), 
-    getSaveFileName(self, fileName) and getAnnotationFormat().
+    In this example, this adapter would create and read JSON files. You can also 
+    inherits from XMLAdapter if using XML files. If you are using an unique 
+    annotations format, that is not used for anything else (not a basic extension
+    for example), you should inherits directly from AnnotationAdapter and also 
+    overwrite __str__(self), getSaveFileName(self, fileName) and 
+    getAnnotationFormat().
     '''
 
     def __init__(self, imageInfo: dict, verbose=0):
         super().__init__(imageInfo, verbose=verbose)
         '''
         Annotations format can have information about the version of the format,
-        about the image itself (height, width, name...) that are present only once
-        in the file. This information should be formatted and added here.
+        about the image itself (height, width, name...) that are present only 
+        once in the file. This information should be formatted and added here.
 
         imageInfo parameter contains at least "name", "height" and "width" values
-        for the current image. To access to information, use imageInfo['name'] for
-        example
+        for the current image. To access to information, use imageInfo['name'] 
+        for example
         '''
 
     def addAnnotation(self, classInfo: {}, points):
         '''
-        Here is the method adding an annotation, this is where you have to 
-        format the data to get the correct annotations format. Using the 
+        Here is the method adding an annotation, this is where you have to
+        format the data to get the correct annotations format. Using the
         same keywords and structures as you custom format.
 
         classInfo parameter contains the name, id and other information you
@@ -62,19 +63,21 @@ class CustomAdapter(JSONAdapter):
         class. You should implement that part here. If nothing has to be done
         keep the method and use the pass keyword as done here.
 
-        You can access to class information with classInfo parameter. For example,
-        to get access to the class ID, use classInfo['id']
+        You can access to class information with classInfo parameter. For 
+        example, to get access to the class ID, use classInfo['id']
         '''
         pass
 
     def saveToFile(self, savePath, fileName):
         '''
-        If you have specific tasks to realize before saving, you should do them here.
+        If you have specific tasks to realize before saving, you should do them 
+        here.
         '''
         super().saveToFile(savePath, fileName)
         '''
-        Except the saving is different than just writing the data (object.__str__()) 
-        into a file, you may just call super().saveToFile() has written before.
+        Except the saving is different than just writing the data 
+        (object.__str__()) into a file, you may just call 
+        super().saveToFile() has written before.
         '''
 
     @staticmethod
@@ -101,7 +104,8 @@ class CustomAdapter(JSONAdapter):
         canRead = JSONAdapter.canRead(filePath)
         if canRead:
             '''
-            You can validate the json file to check it has the schema/structure you want
+            You can validate the json file to check it has the schema/structure 
+            you want
             '''
             with open(filePath, 'r') as file:
                 data = json.load(file)
@@ -122,7 +126,8 @@ class CustomAdapter(JSONAdapter):
         masks = []
         with open(filePath, 'r') as file:
             '''
-            Here is the part where you get all annotations information saved in the file.
+            Here is the part where you get all annotations information saved in the 
+            file.
             For each annotation, append a tuple (classIdorName, [[x, y]]) to masks.
             '''
         return masks
