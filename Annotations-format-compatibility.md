@@ -21,10 +21,17 @@ Current supported annotations format are the following :
 You can add support to a currently unsupported annotations format by writing an adapter class inheriting from abstract classes [AnnotationAdapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/datasetTools/AnnotationAdapter.py#L7), [XMLAdapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/datasetTools/AnnotationAdapter.py#L87), or [JSONAdapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/datasetTools/AnnotationAdapter.py#L118) and implementing all abstract methods.  
 _You can use [ASAPAdapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/datasetTools/ASAPAdapter.py) or [LabelMeAdapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/datasetTools/LabelMeAdapter.py) as examples to help you._
 
-Here is the custom adapter template
+Here is the custom adapter template :
 ```python
-class CustomAdapter(JSONAdapter): # In this example, this adapter would create and read JSON files
-    
+class CustomAdapter(JSONAdapter):
+    '''
+    In this example, this adapter would create and read JSON files. You can also inherits from
+    XMLAdapter if using XML files. If you are using an unique annotations format, that is not 
+    used for anything else (not a basic extension for example), you should inherits directly
+    from AnnotationAdapter and also overwrite __str__(self), getSaveFileName(self, fileName) 
+    and getAnnotationFormat().
+    '''
+
     def __init__(self, imageInfo: dict, verbose=0):
         super().__init__(imageInfo, verbose=verbose)
         '''
@@ -93,7 +100,9 @@ class CustomAdapter(JSONAdapter): # In this example, this adapter would create a
     def canRead(filePath):
         canRead = JSONAdapter.canRead(filePath)
         if canRead:
-            # You can validate the json file to check it has the schema/structure you want
+            '''
+            You can validate the json file to check it has the schema/structure you want
+            '''
             with open(filePath, 'r') as file:
                 data = json.load(file)
                 try:
@@ -101,7 +110,9 @@ class CustomAdapter(JSONAdapter): # In this example, this adapter would create a
                     canRead = True
                 except sch.exceptions.ValidationError as err:
                     canRead = False
-            # You can also check by other methods if it is a file is readable
+            '''
+            You can also check by other methods if it is a file is readable
+            '''
         return canRead
 
     @staticmethod
