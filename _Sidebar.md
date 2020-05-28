@@ -10,5 +10,5 @@
 
 **Technical Information**
 * [Annotations format compatibility](Annotations-format-compatibility)
-  * TODO [Writing your custom annotation format adapter](Writing-your-custom-annotation-format-adapter)
+  * [Writing your custom annotation format adapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Annotations-format-compatibility#3-adding-another-annotations-format)
 * TODO [Using your own dataset and classes](Using-your-own-dataset-and-classes)
