@@ -28,37 +28,72 @@ class CustomAdapter(JSONAdapter): # In this example, this adapter would create a
     def __init__(self, imageInfo: dict, verbose=0):
         super().__init__(imageInfo, verbose=verbose)
         '''
-        You should put here basic information
+        Annotations format can have information about the version of the format,
+        about the image itself (height, width, name...) that are present only once
+        in the file. This information should be formatted and added here.
+
+        imageInfo parameter contains at least "name", "height" and "width" values
+        for the current image. To access to information, use imageInfo['name'] for
+        example
         '''
 
     def addAnnotation(self, classInfo: {}, points):
-        if classInfo["name"] not in self.classCount:
-            self.classCount[classInfo["name"]] = 0
-        mask = {
-            "label": "{} {} ({})".format(classInfo["name"], self.classCount[classInfo["name"]], self.nbAnnotation),
-            "points": points,
-            "group_id": int(classInfo["id"]),
-            "shape_type": "polygon",
-            "flags": {}
-        }
-        self.data["shapes"].append(mask)
-        self.classCount[classInfo["name"]] += 1
-        self.nbAnnotation += 1
+        '''
+        Here is the method adding an annotation, this is where you have to 
+        format the data to get the correct annotations format. Using the 
+        same keywords and structures as you custom format.
+
+        classInfo parameter contains the name, id and other information you
+        may have added for the given annotation/mask. For example, use
+        classInfo['name'] to get access to the class name of the current mask
+        '''
+        pass
 
     def addAnnotationClass(self, classInfo: {}):
+        '''
+        Some annotations formats are saving informations about each detection
+        class. You should implement that part here. If nothing has to be done
+        keep the method and use the pass keyword as done here.
+
+        You can access to class information with classInfo parameter. For example,
+        to get access to the class ID, use classInfo['id']
+        '''
         pass
 
     def saveToFile(self, savePath, fileName):
+        '''
+        If you have specific tasks to realize before saving, you should do them here.
+        '''        
         super().saveToFile(savePath, fileName)
+        '''
+        Except the saving is different than just writing the data (object.__str__()) 
+        into a file, you may just call super().saveToFile() has written before.
+        '''
 
     @staticmethod
     def getPriorityLevel():
-        return 9
+        '''
+        Return an integer here representing the priority level of the adapter.
+        When datasetWrapper has to create the masks of an image and it has not
+        received any Adapter class in parameters, it will automatically choose
+        the Adapter class that can read one of all annotations files available
+        with the highest priority level.
+        
+        Example :
+        There are a Label Me Annotations file and an ASAP Annotations file for
+        the same image when you started the inference. There is no choice for a
+        specific adapter. The Wrapper will check for compatible annotations files
+        extensions (so .xml and .json). For each file, it will test each Adapter
+        and it will keep one file with an Adapter that can read it. This choice
+        is made using the priority level. If two adapters are available, the one
+        with the highest priority level.
+        '''
 
     @staticmethod
     def canRead(filePath):
         canRead = JSONAdapter.canRead(filePath)
         if canRead:
+            # You can validate the json file to check it has the schema/structure you want
             with open(filePath, 'r') as file:
                 data = json.load(file)
                 try:
@@ -66,23 +101,18 @@ class CustomAdapter(JSONAdapter): # In this example, this adapter would create a
                     canRead = True
                 except sch.exceptions.ValidationError as err:
                     canRead = False
+            # You can also check by other methods if it is a file is readable
         return canRead
 
     @staticmethod
     def readFile(filePath):
-        canRead = LabelMeAdapter.canRead(filePath)
+        canRead = CustomAdapter.canRead(filePath)
         assert canRead
         masks = []
         with open(filePath, 'r') as file:
-            data = json.load(file)
-            if data['version'] != LABELME_VERSION:
-                print("{} version ({}) of annotation file is different from the".format(filePath, data["version"]),
-                      "one used to implement LabelMe annotation reader ({}).".format(LABELME_VERSION))
-                print("Errors may occur so consider updating LabelMeAdapter::readFile().")
-            for i, shape in enumerate(data["shapes"]):
-                ptsMask = []
-                for coordinates in shape["points"]:
-                    ptsMask.append([coordinates[0], coordinates[1]])
-                masks.append((shape["group_id"], ptsMask))
+            '''
+            Here is the part where you get all annotations information saved in the file.
+            For each annotation, append a tuple (classIdorName, [[x, y]]) to masks.
+            '''
         return masks
 ```
