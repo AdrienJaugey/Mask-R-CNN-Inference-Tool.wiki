@@ -25,11 +25,11 @@ Here is the custom adapter template :
 ```python
 class CustomAdapter(JSONAdapter):
     '''
-    In this example, this adapter would create and read JSON files. You can also inherits from
-    XMLAdapter if using XML files. If you are using an unique annotations format, that is not 
-    used for anything else (not a basic extension for example), you should inherits directly
-    from AnnotationAdapter and also overwrite __str__(self), getSaveFileName(self, fileName) 
-    and getAnnotationFormat().
+    In this example, this adapter would create and read JSON files. You can also inherits
+    from XMLAdapter if using XML files. If you are using an unique annotations format, 
+    that is not used for anything else (not a basic extension for example), you should 
+    inherits directly from AnnotationAdapter and also overwrite __str__(self), 
+    getSaveFileName(self, fileName) and getAnnotationFormat().
     '''
 
     def __init__(self, imageInfo: dict, verbose=0):
@@ -70,7 +70,7 @@ class CustomAdapter(JSONAdapter):
     def saveToFile(self, savePath, fileName):
         '''
         If you have specific tasks to realize before saving, you should do them here.
-        '''        
+        '''
         super().saveToFile(savePath, fileName)
         '''
         Except the saving is different than just writing the data (object.__str__()) 
@@ -85,7 +85,7 @@ class CustomAdapter(JSONAdapter):
         received any Adapter class in parameters, it will automatically choose
         the Adapter class that can read one of all annotations files available
         with the highest priority level.
-        
+
         Example :
         There are a Label Me Annotations file and an ASAP Annotations file for
         the same image when you started the inference. There is no choice for a
