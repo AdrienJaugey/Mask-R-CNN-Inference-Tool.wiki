@@ -132,3 +132,14 @@ class CustomAdapter(JSONAdapter):
             '''
         return masks
 ```
+
+Finally, you should add your custom Adapter class at the end of the [AnnotationAdapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/datasetTools/AnnotationAdapter.py#L142) script. You just have to import the class (do it at the end like for `ASAPAdapter` and `LabelMeAdapter`) and adding it to `ANNOTATION_ADAPTERS` list.
+
+Here is an example of what it should be with the `CustomAdapter` class :
+```python
+from datasetTools.ASAPAdapter import ASAPAdapter
+from datasetTools.LabelMeAdapter import LabelMeAdapter
+from datasetTools.CustomAdapter import CustomAdapter
+
+ANNOTATION_ADAPTERS = [ASAPAdapter, LabelMeAdapter, CustomAdapter]
+```
