@@ -35,8 +35,8 @@ To use the available tools in this repository, you will need to install a few th
 3. Go to your Desktop. You can move the shortcut wherever you want, it will be used to access the tool, so put it where you can easily access.
 4. Right click on the shortcut and then click on ```Properties```.
 5. Set the **Start in** path to the directory which contains the downloaded repository from the [first part of this installation guide](#1-getting-all-the-required-tools-files) part.
-6. In the **Target** field, replace ```C:\Users\<USER>\miniconda3``` with ```TensorFlow1_7 && jupyter notebook```.
-7. (OPTIONAL) To start a specific notebook directly from the shortcut, just add the notebook file name at the end of the **Target** field. This should look like ```activate.bat TensorFlow1_7 && jupyter notebook MyNotebook.ipynb```
+6. In the **Target** field, replace ```C:\Users\<USER>\miniconda3``` with ```Skinet && jupyter notebook```.
+7. (OPTIONAL) To start a specific notebook directly from the shortcut, just add the notebook file name at the end of the **Target** field. This should look like ```activate.bat Skinet && jupyter notebook MyNotebook.ipynb```
 8. (OPTIONAL) The shortcut icon can be changed to something that fits better.
 9. Click ```OK```
 
