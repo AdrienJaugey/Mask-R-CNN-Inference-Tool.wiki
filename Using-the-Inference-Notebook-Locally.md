@@ -32,7 +32,7 @@ The development and training environment was the following :
 
 [EdjeElectronics' tutorial](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10#2-set-up-tensorflow-directory-and-anaconda-virtual-environment) has been used and combined with Mask R-CNN dependencies to create the Anaconda Environment.
 
-Installation Guide will come later.
+You can find an installation guide [here](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Installation-Guide).
 
 # 2. Configuration of the notebook
 There is no real specific configuration for the local usage of the notebook. However, you should create an _images_ directory in the directory where the notebook is located and keep the same structure as this repository (_mrcnn_ and _datasetTools_ directories with their respective files, _nephrology.py_ at the same place than the notebooks...). Then put the image(s) you want to start the inference on into the _images_ directory.
