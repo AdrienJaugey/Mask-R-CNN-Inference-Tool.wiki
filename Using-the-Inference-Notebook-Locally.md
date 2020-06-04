@@ -1,6 +1,6 @@
 # Index
-1. [Specific requirements](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#1-specific-requirements)
-2. [Configuration of the notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#2-configuration-of-the-notebook)
+1. [Specific requirements](#1-specific-requirements)
+2. [Configuration of the notebook](#2-configuration-of-the-notebook)
 
 # 1. Specific requirements
 You will need a compatible python environment to use the notebook. Having a [CUDA-capable GPU](https://developer.nvidia.com/cuda-gpus) is required.
