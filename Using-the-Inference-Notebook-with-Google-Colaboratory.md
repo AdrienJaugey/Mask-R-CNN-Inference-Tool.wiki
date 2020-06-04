@@ -1,12 +1,12 @@
 Using the Notebook Inference on Google Colaboratory will ask you a bit more of configuration. Common requirements and configuration are provided in the [Using the Inference Notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook) page. 
 
 # Index
-1. [Specific requirements](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#specific-requirements)
-   * [Getting the files easily without upload](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#getting-the-files-easily-without-upload)
-2. [Configuration of the notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#configuration-of-the-notebook)
-   * ["Connecting to Google Drive" cell](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#connecting-to-google-drive-cell)
-   * ["Retrieving your image(s)" cell](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#retrieving-your-images-cell)
-   * ["By copy from Google Drive" and "Retrieving Weights File" cells](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-with-Google-Colaboratory#by-copy-from-google-drive-and-retrieving-weights-file-cells)
+1. [Specific requirements](#1-specific-requirements)
+   * [Getting the files easily without upload](#getting-the-files-easily-without-upload)
+2. [Configuration of the notebook](#2-configuration-of-the-notebook)
+   * ["Connecting to Google Drive" cell](#connecting-to-google-drive-cell)
+   * ["Retrieving your image(s)" cell](#retrieving-your-images-cell)
+   * ["By copy from Google Drive" and "Retrieving Weights File" cells](#by-copy-from-google-drive-and-retrieving-weights-file-cells)
 
 
 # 1. Specific requirements
@@ -23,7 +23,7 @@ You can get the files directly in your Google Drive folder without having to upl
 
 4. Repeat steps 1 to 3 for each file or folder you have to get.
 
-# Configuration of the notebook
+# 2. Configuration of the notebook
 A few variables have to be set in order to be able to run the notebook on Google Colaboratory. These are essentially paths to the needed files in Google Drive.
 
 ## "Connecting to Google Drive" cell
