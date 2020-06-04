@@ -9,5 +9,5 @@ Welcome to the Custom-Mask-R-CNN-for-kidney-s-cell-recognition wiki!
 
 **Technical Information**
 * [Annotations format compatibility](Annotations-format-compatibility)
-  * [Writing your custom annotation format adapter](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Annotations-format-compatibility#3-adding-another-annotations-format)
+  * [Writing your custom annotation format adapter](Annotations-format-compatibility#3-adding-another-annotations-format)
 * TODO [Using your own dataset and classes](Using-your-own-dataset-and-classes)
