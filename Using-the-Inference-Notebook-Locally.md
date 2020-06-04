@@ -3,7 +3,7 @@
 2. [Configuration of the notebook](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Using-the-Inference-Notebook-Locally#2-configuration-of-the-notebook)
 
 # 1. Specific requirements
-You will need a compatible python environment to use the notebook. Having a GPU that can run AI easily is strongly recommended.
+You will need a compatible python environment to use the notebook. Having a [CUDA-capable GPU](https://developer.nvidia.com/cuda-gpus) is required.
 
 The development and training environment was the following :
 * Python 3.5 (using Anaconda Interpreter)
