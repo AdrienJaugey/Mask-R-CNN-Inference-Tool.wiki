@@ -9,7 +9,7 @@ The development and training environment was the following :
 * Python 3.5 (using Anaconda Interpreter)
 * [CUDA 9.0](https://developer.nvidia.com/cuda-90-download-archive)
 * [cuDNN 7.0](https://developer.nvidia.com/rdp/cudnn-archive)
-* Python Librairies ([environment.yml](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/environment.yml) file is available to create the anaconda environment):
+* Python Librairies ([environment.yml](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/environment.yml) file is available to create the Anaconda environment):
   * cython==0.29.16
   * h5py==2.10.0
   * html5lib==0.9999999
