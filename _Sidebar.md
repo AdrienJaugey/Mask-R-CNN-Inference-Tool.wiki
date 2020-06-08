@@ -5,7 +5,7 @@
 * [Using the Inference Notebook](Using-the-Inference-Notebook)
   * [Specific steps for Google Colaboratory](Using-the-Inference-Notebook-with-Google-Colaboratory)
   * [Specific steps for local usage](Using-the-Inference-Notebook-Locally)
-    * [Installation Guide](Installation-Guide)
+    * Installation Guide ([EN](Installation-Guide)|[FR](Guide-d'installation))
 * TODO [Using the Training Notebook](Using-the-Training-Notebook)
 
 **Technical Information**
