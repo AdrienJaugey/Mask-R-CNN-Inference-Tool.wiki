@@ -113,7 +113,7 @@ class CustomAdapter(JSONAdapter):
             with open(filePath, 'r') as file:
                 data = json.load(file)
                 try:
-                    sch.validate(instance=data, schema=LABELME_SCHEMA)
+                    sch.validate(instance=data, schema=CUSTOM_FORMAT_SCHEMA)
                     canRead = True
                 except sch.exceptions.ValidationError as err:
                     canRead = False
