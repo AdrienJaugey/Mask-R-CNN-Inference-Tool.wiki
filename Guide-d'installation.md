@@ -21,7 +21,7 @@ Pour utiliser les outils disponibles dans ce dépôt GitHub, vous aurez au préa
 
 # 3. Installer CUDA Toolkit 9.0 et cuDNN 7.0
 1. Télécharger et installer [CUDA Toolkit 9.0](https://developer.nvidia.com/cuda-90-download-archive).
-2. Télécharger et installer [cuDNN 7.0](https://developer.nvidia.com/rdp/cudnn-archive).
+2. Télécharger et installer [cuDNN 7.0.5 pour CUDA 9.0](https://developer.nvidia.com/rdp/cudnn-archive).
     1. Décompresser l'archive dans le dossier ```C:\tools``` (le chemin ```C:\tools\cuda\bin``` devrait être accessible).
     2. Se déplacer dans les dossiers ```cuda``` puis ```bin``` et copier le chemin d'accès (au-dessus de la zone d'affichage des dossiers/fichiers).
     3. En utilisant la **Barre de Recherche Windows**, chercher "path" ou "variables d'environnement" et cliquer sur le premier résultat.
