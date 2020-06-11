@@ -7,8 +7,8 @@ You will need a compatible python environment to use the notebook. Having a [CUD
 
 The development and training environment was the following :
 * Python 3.5 (using Anaconda Interpreter)
-* [CUDA 9.0](https://developer.nvidia.com/cuda-90-download-archive) (see [installation instructions](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Installation-Guide#3-installing-cuda-toolkit-90-and-cudnn-70))
-* [cuDNN 7.0](https://developer.nvidia.com/rdp/cudnn-archive) (see [installation instructions](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Installation-Guide#3-installing-cuda-toolkit-90-and-cudnn-70))
+* [CUDA 9.0](https://developer.nvidia.com/cuda-90-download-archive) (see [installation instructions](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Installation-Guide#3-installing-cuda-toolkit-and-cudnn))
+* [cuDNN 7.0](https://developer.nvidia.com/rdp/cudnn-archive) (see [installation instructions](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Installation-Guide#3-installing-cuda-toolkit-and-cudnn))
 * Python Librairies ([environment.yml](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/blob/master/environment.yml) file is available to [create the Anaconda environment](https://github.com/AdrienJaugey/Custom-Mask-R-CNN-for-kidney-s-cell-recognition/wiki/Installation-Guide#2-setting-up-the-python-environment)):
   * cython==0.29.16
   * h5py==2.10.0
