@@ -3,7 +3,7 @@ To use the available tools in this repository, you will need to install a few th
 # Index
 1. [Getting all the required tool's files](#1-getting-all-the-required-tools-files)
 2. [Setting up the Python Environment](#2-setting-up-the-python-environment)
-3. [Installing CUDA Toolkit 9.0 and cuDNN 7.0](#3-installing-cuda-toolkit-90-and-cudnn-70)
+3. [Installing CUDA Toolkit and cuDNN](#3-installing-cuda-toolkit-and-cudnn)
 4. [Making a shortcut to easily open the tools](#4-making-a-shortcut-to-easily-open-the-tools)
 
 # 1. Getting all the required tool's files
@@ -19,9 +19,9 @@ To use the available tools in this repository, you will need to install a few th
     * To switch the drive you are using, just write its letter adding ":" and then press ENTER (for example, to switch from C drive to D drive, write ```D:``` and press ENTER).  
 4. Execute the following command: ```conda env create -f environment.yml```.
 
-# 3. Installing CUDA Toolkit 9.0 and cuDNN 7.0
+# 3. Installing CUDA Toolkit and cuDNN
 1. Download and install [CUDA Toolkit 9.0](https://developer.nvidia.com/cuda-90-download-archive).
-2. Download and install [cuDNN 7.0](https://developer.nvidia.com/rdp/cudnn-archive).
+2. Download and install [cuDNN 7.0.5 for CUDA 9.0](https://developer.nvidia.com/rdp/cudnn-archive).
     1. Unzip in the ```C:\tools``` directory (you should have ```C:\tools\cuda\bin``` present).
     2. Move to ```cuda``` and the ```bin``` directory and copy the directory path (at the top of the file display area).
     3. Using **Windows Search Bar**, search "path" or "environment variables" and click on the first result.
